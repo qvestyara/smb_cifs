@@ -1,6 +1,9 @@
 # smb_cifs
 
 `smb_cifs` is a desktop app for finding SMB servers, viewing shared folders, and mounting them on Ubuntu.
+<img width="760" height="672" alt="Screenshot From 2026-12-14 19-39-30" src="https://github.com/user-attachments/assets/c5c7ecae-e21b-42f0-ae14-d04a94c2e29a" />
+<img width="760" height="672" alt="Screenshot From 2026-12-14 19-39-39" src="https://github.com/user-attachments/assets/8b3867a6-f30d-46da-ab02-70f13a26a799" />
+
 
 ## Install
 
